@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "WaterMC_BD",
+    "username": "Prime_WaterMC",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "play.watermcbd.qzz.io",
     "port": 25654,
-    "version": "1.21.1"
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
@@ -30,7 +30,7 @@
       "repeat": false,
       "repeat-delay": 500,
       "messages": [
-        "/login (123456)"
+        "/login (ILLEGALBOT)"
       ]
     },
     "chat-log": true,
